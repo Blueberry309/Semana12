@@ -5,6 +5,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{1F37B972-4CD3-4AB3-95FB-84F5913F2BB4}|TareaSemana12\\TareaSemana12.csproj|c:\\users\\admin\\onedrive\\desktop\\tarea\\tareasemana12\\tareasemana12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1F37B972-4CD3-4AB3-95FB-84F5913F2BB4}|TareaSemana12\\TareaSemana12.csproj|solutionrelative:tareasemana12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F37B972-4CD3-4AB3-95FB-84F5913F2BB4}|TareaSemana12\\TareaSemana12.csproj|C:\\Users\\ADMIN\\OneDrive\\Desktop\\Tarea\\TareaSemana12\\tareasemana12\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F37B972-4CD3-4AB3-95FB-84F5913F2BB4}|TareaSemana12\\TareaSemana12.csproj|solutionrelative:tareasemana12\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,20 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Libreria.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\Tarea\\TareaSemana12\\TareaSemana12\\Libreria.cs",
+              "RelativeDocumentMoniker": "TareaSemana12\\Libreria.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\Tarea\\TareaSemana12\\TareaSemana12\\Libreria.cs",
+              "RelativeToolTip": "TareaSemana12\\Libreria.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAEcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T18:33:21.125Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +40,7 @@
               "RelativeDocumentMoniker": "TareaSemana12\\Program.cs",
               "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\Tarea\\TareaSemana12\\TareaSemana12\\Program.cs",
               "RelativeToolTip": "TareaSemana12\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABOAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACkAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-08T18:24:53.349Z",
               "EditorCaption": ""

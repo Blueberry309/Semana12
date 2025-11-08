@@ -1,0 +1,7 @@
+C:\Users\ADMIN\OneDrive\Desktop\Tarea\TareaSemana12\TareaSemana12\bin\Debug\TareaSemana12.exe.config
+C:\Users\ADMIN\OneDrive\Desktop\Tarea\TareaSemana12\TareaSemana12\bin\Debug\TareaSemana12.exe
+C:\Users\ADMIN\OneDrive\Desktop\Tarea\TareaSemana12\TareaSemana12\bin\Debug\TareaSemana12.pdb
+C:\Users\ADMIN\OneDrive\Desktop\Tarea\TareaSemana12\TareaSemana12\obj\Debug\TareaSemana12.csproj.AssemblyReference.cache
+C:\Users\ADMIN\OneDrive\Desktop\Tarea\TareaSemana12\TareaSemana12\obj\Debug\TareaSemana12.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\OneDrive\Desktop\Tarea\TareaSemana12\TareaSemana12\obj\Debug\TareaSemana12.exe
+C:\Users\ADMIN\OneDrive\Desktop\Tarea\TareaSemana12\TareaSemana12\obj\Debug\TareaSemana12.pdb
